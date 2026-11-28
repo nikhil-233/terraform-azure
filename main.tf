@@ -9,10 +9,10 @@ terraform {
 
 provider "azurerm" {
   features {}
-  client_id = "f300f5aa41cfa2d8f15b"
-  client_secret = "kdc8Q~RZd~oGAmYvERML5WVpdco"
-  tenant_id = "38dbefc3-d57f-4955-b62c-"
-  subscription_id = "387407e5-94af4d37af61c732"
+  client_id = ""
+  client_secret = ""
+  tenant_id = ""
+  subscription_id = ""
 }
 
 //https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/resource_group
